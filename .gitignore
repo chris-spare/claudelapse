@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.mov
+*.mp4
+*.json
